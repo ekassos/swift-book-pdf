@@ -56,7 +56,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 - Update pillow (`12.2.0` to `13.0.0`).
-- Update virtualenv (`21.2.0` to `21.14.9`).
+- Update virtualenv (`21.2.0` to `21.14.13`).
 
 ### Internal
 - Reorganize the package into shared `core`, `cli`, `pdf`, and `epub` modules, with PDF and EPUB builders owning their backend-specific CLI, config, rendering, packaging, and asset code.
